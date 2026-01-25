@@ -1,1 +1,1 @@
-# RAM Digital Twin – КиДСВТ
+# RAM Digital Twin – цифровой двойник
